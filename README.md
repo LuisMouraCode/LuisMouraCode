@@ -15,5 +15,5 @@
 ## Meus projetos
 
 - [Itinerário Informativo Cev](https://github.com/LuisMouraCode/itinerario-informativo)
-- [Site](https://luismouracode.github.io/itinerario-formativo/) - Site informativo e interativo sobre prevenção de queimadas no Piauí: impactos locais, guia prático (urbano e rural), checklist de hábitos e central de emergência e denúncia..
+- [Site](Piauí sem Fogo) - Site informativo e interativo sobre prevenção de queimadas no Piauí: impactos locais, guia prático (urbano e rural), checklist de hábitos e central de emergência e denúncia..
 
