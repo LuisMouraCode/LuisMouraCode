@@ -9,8 +9,7 @@
 
 ## Como me encontrar
 
-- 💼 [LinkedIn]([
-linkedin.com/in/luis-davi-feitosa-moura-5a0037453]) - Conecte-se comigo!
+- 💼 [LinkedIn](https://www.linkedin.com/in/luis-davi-feitosa-moura-5a0037453) - Conecte-se comigo!
 - 📧 luisdfeitosamoura@gmail.com
 
 ## Meus projetos
