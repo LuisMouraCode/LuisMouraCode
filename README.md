@@ -4,7 +4,6 @@
 
 - 🎓 Concluí o ensino médio em 2026 e pretendo cursar Análise e Desenvolvimento de Sistemas.
 - 🤖 Domínio do uso de prompts em ferramentas de inteligência artificial.
-- 🐍 Uso básico de Python, em evolução com novos projetos.
 - 🧠 Interesse em lógica de programação e desenvolvimento de sistemas.
 - 📊 Ferramentas do dia a dia: Word, Excel e PowerPoint.
 
